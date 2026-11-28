@@ -4,50 +4,71 @@
   "sections": {
     "home": {
       "initial_tab": "home",
-      "sha256": "d7e2f269f5d1af53cf43ac831fb584269b499e101b6fb282cc287acac6e4a24d"
+      "sha256": "00d9375275714ce76a10f5165c721cd2467b013c2d0ac5f5554433d8bf2ccc2c"
     },
     "shop": {
       "initial_tab": "shop",
-      "sha256": "8586dde4b4e1e6afce3e778ce9656a8399aaa0e4b78760294d51cff8a0e25447"
+      "sha256": "94ce3c9d77d4172ce1b3f19d0c01cc2a00cb6bed8bceb0d0f887e224187cdfdd"
     },
     "rooms": {
       "initial_tab": "rooms",
-      "sha256": "6863dfd90de88029479f88da48af29cc52bf4d1fb731a4c63700552b61e2507c"
+      "sha256": "897984d92ce66204690ac7220680ff226bf02485e0225e849581a17a86a514bf"
     },
     "clothing": {
       "initial_tab": "clothing",
-      "sha256": "43cf2fd0f3af3053bf24998697a58da01fde4d5e171b4649b5f046068fc36f84"
+      "sha256": "0a5a2a7de35d56a9d25084a395b43d0ac6ab1ce9e21c329aff55802f8ed2c9c8"
     },
     "accessories": {
       "initial_tab": "accessories",
-      "sha256": "f7fd4ef75b612567508fc5dac11324d7f2cff7d32f032e74e4a099e2d7da0b28"
+      "sha256": "33d3fd6c84d82f096696438155be86cb71907e4e6e35e9251f8017bbf5624589"
     },
     "avatar-poses": {
       "initial_tab": "avatar-poses",
-      "sha256": "2a478df717e051e3e0127668589ba40ec07efde1d9895920f1c830514e142eca"
+      "sha256": "43d5d5c8e195e837323a5c9b5f0c85a5df21bac42a4b2f0cde325aac66422688"
     },
     "body": {
       "initial_tab": "body",
-      "sha256": "140047397e1f21864d662448b2d1c57400a54647da123658af9e7f49ac1548f7"
+      "sha256": "e60436b6463d551625745ddf9028629990e0363e194a9b9d1e3e241afbdc2b99"
     },
     "pets": {
       "initial_tab": "pets",
-      "sha256": "3cc1bbec5d4939a1a405b573ecbfa9950cb640423d8e34314fed9767648da1bd"
+      "sha256": "0cd7011c731231eceef99a0b82c716e2361f9d5d0fbeb6feb2fe975fdaf5da1d"
     },
     "cutouts": {
       "initial_tab": "cutouts",
-      "sha256": "77f35a5ba2aba1ad2566ac70c82450616b343377f412136efea7aadff0a27f49"
+      "sha256": "1c4d8c53ac4b73928e474a39be468180f731da0c6f4560d0f83369696c2b5a20"
     },
     "creator-only": {
       "initial_tab": "creator-only",
-      "sha256": "33828ef107275256c5707ddbeb5e158abc2a5ead49e61c095664791834e79f26"
+      "sha256": "bb4642525343c683c4c8d5486b9cf5801f3ba1dbb630508430b1267c8bebf32c"
     }
   },
   "live_imvu_save_verified": false,
+  "page_heroes": {
+    "home": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-home-v2.png",
+    "shop": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-shop-v2.png",
+    "rooms": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-rooms-v2.png",
+    "clothing": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-clothing-v2.png",
+    "accessories": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-accessories-v2.png",
+    "avatar-poses": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-avatar-poses-v2.png",
+    "body": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-body-v2.png",
+    "pets": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-pets-v2.png",
+    "cutouts": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-cutouts-v2.png",
+    "creator-only": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-creator-only-v2.png"
+  },
+  "unique_category_heroes": 10,
   "asset_urls": [
     "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/pearl-noir-hero.png",
-    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/rose-couture.png",
-    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/ribbon-details.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-home-v2.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-clothing-v2.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-body-v2.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-accessories-v2.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-shop-v2.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-rooms-v2.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-avatar-poses-v2.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-pets-v2.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-cutouts-v2.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-creator-only-v2.png",
     "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/celestial-cursor.png",
     "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/celestial-cursor-link.png"
   ]

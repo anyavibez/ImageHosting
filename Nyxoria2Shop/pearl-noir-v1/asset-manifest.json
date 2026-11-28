@@ -6,30 +6,120 @@
     {
       "file": "assets/celestial-cursor-link.png",
       "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/celestial-cursor-link.png",
+      "width": 32,
+      "height": 32,
       "bytes": 292,
       "sha256": "b0facdd8f976e571a2a4a3ba4e11fd154df27665f5d1ebfa6d7df9f88b9e0077"
     },
     {
       "file": "assets/celestial-cursor.png",
       "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/celestial-cursor.png",
+      "width": 32,
+      "height": 32,
       "bytes": 366,
       "sha256": "f3af1221480d3cd7547a63815f0a96c30ed32e10650b6eba599083ddc495b775"
     },
     {
+      "file": "assets/glam-accessories-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-accessories-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2234878,
+      "sha256": "6ab127c851b1e28e68bb3a249acae5204df4cc4f7e9f44aa034dacd6a2c79451"
+    },
+    {
+      "file": "assets/glam-avatar-poses-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-avatar-poses-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2381288,
+      "sha256": "5f3207e8bc17d9d82dda4e20047c1f73924fc26301b2805a0af9dc4e0dd347fe"
+    },
+    {
+      "file": "assets/glam-body-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-body-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2347651,
+      "sha256": "c318440605fb76aea911d5492a2ff32f8462935dd065cf078ba892c9add80e4d"
+    },
+    {
+      "file": "assets/glam-clothing-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-clothing-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2167836,
+      "sha256": "5074909cb96c10ffb0fc8835ef5bb106310fdd84c17e9db3e948a3e7b36e8823"
+    },
+    {
+      "file": "assets/glam-creator-only-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-creator-only-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2368565,
+      "sha256": "6c2af7028734ee313a506607d97eb5e4fb6d1e2a495614901cf5df925f1250b4"
+    },
+    {
+      "file": "assets/glam-cutouts-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-cutouts-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2312162,
+      "sha256": "3eb2babc2399c7b3108a214d3368fd705005794d993d77b16afb19d025c4b652"
+    },
+    {
+      "file": "assets/glam-home-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-home-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2040456,
+      "sha256": "f681f6bdb2bc13e30b3e6481d48213ec5de928f64c62d128444c562c30b5bd61"
+    },
+    {
+      "file": "assets/glam-pets-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-pets-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2455464,
+      "sha256": "b5737dde40e113930c3b4218e56c19359330c3bb6e8f459b0e27544f8a4fc627"
+    },
+    {
+      "file": "assets/glam-rooms-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-rooms-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2234573,
+      "sha256": "36ea48f33ab378c35b4491b3faafd567a7062249b40a1ff36052b9a8b1e69102"
+    },
+    {
+      "file": "assets/glam-shop-v2.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-shop-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2461676,
+      "sha256": "1194ec472cce9e8507af3821c48c580e992a9e812600517eebbbb045df8c40f5"
+    },
+    {
       "file": "assets/pearl-noir-hero.png",
       "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/pearl-noir-hero.png",
+      "width": 1536,
+      "height": 1024,
       "bytes": 2732577,
       "sha256": "8bbcbf79f845d5aba27551e7ab45d3ed15c8cdda006646043455464878d39a32"
     },
     {
       "file": "assets/ribbon-details.png",
       "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/ribbon-details.png",
+      "width": 1254,
+      "height": 1254,
       "bytes": 3321389,
       "sha256": "9ec43ab0bcf9c1ad47a42c5d8e8da108aff9764e360c4add3a1b4d99daf439ba"
     },
     {
       "file": "assets/rose-couture.png",
       "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/rose-couture.png",
+      "width": 1536,
+      "height": 1024,
       "bytes": 3373917,
       "sha256": "6773a396708f5f389ff8a4145df246dfdadff1bc682588e13b514c1788e737d7"
     }
