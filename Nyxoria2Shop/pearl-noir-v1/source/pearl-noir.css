@@ -1,0 +1,65 @@
+
+/* Nyxoria2 / Pearl Noir. Scoped, responsive, no JavaScript. */
+.anv-celestial{max-width:1180px!important;margin:0 auto!important;background:#fff7fa!important;color:#422d3c!important;border:1px solid #be8e9d!important;border-radius:24px!important;box-shadow:0 28px 90px #09050d77,inset 0 0 0 5px #fff5!important;font:16px/1.7 Georgia,serif!important;overflow:hidden}
+.anv-celestial .anv-header{min-height:100px;padding:24px 4%!important;background:linear-gradient(115deg,#261d2a,#49303e)!important;border-bottom:1px solid #bd899c!important;color:#fff2f7}
+.anv-celestial .anv-brand-name{font-size:35px!important;letter-spacing:1px!important;color:#fff0f5!important;text-shadow:none!important}
+.anv-celestial .anv-brand-mark{color:#e7aec2!important;background:#fff1f512!important;border-color:#9b7088!important}
+.anv-celestial .anv-brand small{font:14px/1.6 Arial,sans-serif!important;letter-spacing:2px!important;color:#e3bdcd!important;text-transform:uppercase}
+.anv-celestial .anv-tab-hint{font-size:16px!important;color:#f4d7e3!important}
+.anv-celestial .anv-tab-navigation{padding:18px 3%!important;gap:8px!important;background:#2d222f!important;border-bottom:1px solid #bd8d9e!important;display:flex!important;flex-wrap:wrap!important;justify-content:center!important}
+.anv-celestial .anv-tab-navigation label{font:14px/1.4 Arial,sans-serif!important;padding:12px 15px!important;border-radius:7px!important;background:#ffffff08!important;color:#f8e2eb!important;border:1px solid #896477!important;min-height:44px}
+.anv-celestial .anv-tab-navigation label:hover{background:#6e4057!important;color:#fff!important}
+.anv-celestial .anv-hero{height:560px!important;min-height:0!important;border-radius:0!important;border:0!important;background:#eac2d3!important;overflow:hidden!important}
+.anv-celestial .anv-hero-art{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;animation:none!important;filter:none!important}
+.anv-celestial .anv-hero:before{background:linear-gradient(90deg,#fff4f6b3 0%,#fff1f43b 38%,transparent 60%)!important}
+.anv-celestial .anv-hero-copy{left:5%!important;top:50%!important;transform:translateY(-50%)!important;width:42%!important;padding:30px 0!important;text-align:left!important;background:none!important}
+.anv-celestial .anv-hero h1{font:normal 66px/1.05 Georgia,serif!important;letter-spacing:-2px!important;color:#382333!important;text-shadow:0 1px 20px #fff8!important;margin:0 0 22px!important}
+.anv-celestial .anv-hero h1 em{font-style:italic!important;color:#853f60!important}
+.anv-celestial .anv-hero-sub{font:17px/1.8 Georgia,serif!important;color:#513343!important;max-width:27ch!important;text-shadow:none!important}
+.anv-celestial .anv-hero-divider{color:#98516e!important;margin:24px 0!important;width:160px!important}
+.anv-celestial .anv-section{padding:42px 4%!important;background:#fff8fb!important}
+.anv-celestial .anv-section-head h2{font:italic 36px/1.25 Georgia,serif!important;color:#60344c!important;text-shadow:none!important}
+.anv-celestial .anv-heading-star{color:#b07992!important;font-size:20px!important}
+.anv-celestial .anv-panel-intro{font:16px/1.9 Georgia,serif!important;color:#674c5d!important;max-width:850px!important}
+.anv-celestial .anv-collection{border-radius:16px!important;border:1px solid #dab4c4!important;background:#fff!important;box-shadow:0 8px 26px #48213814!important}
+.anv-celestial .anv-collection img{height:240px!important;object-fit:cover!important;object-position:center 27%!important}
+.anv-celestial .anv-collection:nth-child(2) img{object-position:72% center!important}
+.anv-celestial .anv-collection-label{background:linear-gradient(0deg,#251925f5,#332131bb 65%,transparent)!important;padding:45px 20px 24px!important}
+.anv-celestial .anv-collection-label h3{font:italic 29px/1.2 Georgia,serif!important;color:#fff4f8!important;text-shadow:none!important}
+.anv-celestial .anv-collection-label p{font:14px/1.5 Arial,sans-serif!important;color:#f1cfdd!important}
+.anv-celestial .anv-moodboard{border-block:1px solid #e6c5d2!important;background:linear-gradient(130deg,#f9e7ef,#fff9fc)!important}
+.anv-celestial .anv-gallery-copy{font-size:16px!important;color:#76546a!important}
+.anv-celestial .anv-art-frame{border-radius:14px!important;border-color:#d2a7bb!important;background:#fff!important;box-shadow:0 12px 24px #76435a17!important}
+.anv-celestial .anv-art-img img{aspect-ratio:1/1!important;object-fit:cover!important;object-position:67% center!important}
+.anv-celestial .anv-art-frame:nth-child(4) img{object-position:80% 15%!important}
+.anv-celestial .anv-art-cap{font-size:17px!important;color:#68354e!important}
+.anv-celestial .anv-art-cap small{font:14px/1.5 Arial,sans-serif!important;color:#76546a!important}
+.anv-celestial .anv-spotlight{padding:25px!important;border-radius:13px!important;border:1px solid #dfbfcd!important;background:#fff!important;box-shadow:0 6px 18px #70425c0c!important}
+.anv-celestial .anv-spotlight h3{font:italic 25px/1.3 Georgia,serif!important;color:#68354e!important}
+.anv-celestial .anv-spotlight p{font-size:16px!important;color:#674c5d!important}
+.anv-celestial .anv-editorial{margin:28px 4% 42px!important;min-height:300px!important;border-radius:17px!important;border:1px solid #c48b9f!important;background:#2d202e!important}
+.anv-celestial .anv-editorial:before{background:linear-gradient(90deg,#261a2af5,#382333c9 48%,#261a2a22)!important}
+.anv-celestial .anv-editorial-copy{position:relative;z-index:1}
+.anv-celestial .anv-editorial h2{font:italic 38px/1.2 Georgia,serif!important;color:#fff2f7!important}
+.anv-celestial .anv-editorial p{font-size:17px!important;color:#f3dbe5!important}
+.anv-celestial .anv-cta a{font:16px/1.5 Arial,sans-serif!important;color:#fff!important;background:#864260!important;border:1px solid #d7a2ba!important;padding:12px 22px!important;border-radius:7px!important}
+.anv-celestial .anv-legal{background:#f4e4ed!important;border-color:#cba3b6!important}
+.anv-celestial .anv-legal h2{font-size:30px!important;color:#61364d!important}
+.anv-celestial .anv-legal h3{font-size:21px!important;color:#61364d!important}
+.anv-celestial .anv-legal p{font-size:15px!important;color:#65465b!important}
+.anv-celestial .anv-footer{background:#2b202e!important;padding:32px!important;color:#edcddd!important}
+.anv-celestial .anv-footer p{font-size:16px!important;color:#edcddd!important}
+.anv-celestial label:focus-visible,.anv-celestial a:focus-visible{outline:3px solid #9c416c!important;outline-offset:4px!important}
+@media(max-width:760px){.anv-celestial{border-radius:0!important}.anv-celestial .anv-header{padding:20px 5%!important}.anv-celestial .anv-brand-name{font-size:30px!important}.anv-celestial .anv-tab-hint{display:none!important}.anv-celestial .anv-tab-navigation{gap:6px!important;padding:12px!important}.anv-celestial .anv-tab-navigation label{padding:10px!important;flex:1 1 27%;text-align:center}.anv-celestial .anv-hero{height:500px!important}.anv-celestial .anv-hero-art{object-position:63% center!important}.anv-celestial .anv-hero:before{background:linear-gradient(0deg,#fff3f8ed,transparent 85%)!important}.anv-celestial .anv-hero-copy{top:auto!important;bottom:0!important;left:5%!important;transform:none!important;width:90%!important;padding:24px 0!important}.anv-celestial .anv-hero h1{font-size:45px!important;margin-bottom:12px!important}.anv-celestial .anv-hero-sub{font-size:16px!important;max-width:30ch!important}.anv-celestial .anv-hero-divider{display:none!important}.anv-celestial .anv-section-head h2{font-size:29px!important}.anv-celestial .anv-collection{width:100%!important;flex:1 1 100%!important}.anv-celestial .anv-collection img{height:280px!important}.anv-celestial .anv-editorial-copy{width:100%!important}.anv-celestial .anv-editorial h2{font-size:30px!important}}
+@media(prefers-reduced-motion:reduce){.anv-celestial *,.anv-celestial *:before,.anv-celestial *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+#anv-page-home:checked ~ .anv-tab-navigation > label[for="anv-page-home"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}
+#anv-page-shop:checked ~ .anv-tab-navigation > label[for="anv-page-shop"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}
+#anv-page-rooms:checked ~ .anv-tab-navigation > label[for="anv-page-rooms"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}
+#anv-page-clothing:checked ~ .anv-tab-navigation > label[for="anv-page-clothing"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}
+#anv-page-accessories:checked ~ .anv-tab-navigation > label[for="anv-page-accessories"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}
+#anv-page-avatar-poses:checked ~ .anv-tab-navigation > label[for="anv-page-avatar-poses"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}
+#anv-page-body:checked ~ .anv-tab-navigation > label[for="anv-page-body"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}
+#anv-page-pets:checked ~ .anv-tab-navigation > label[for="anv-page-pets"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}
+#anv-page-cutouts:checked ~ .anv-tab-navigation > label[for="anv-page-cutouts"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}
+#anv-page-creator-only:checked ~ .anv-tab-navigation > label[for="anv-page-creator-only"]{background:linear-gradient(120deg,#f6d7e4,#d89ab8)!important;color:#3a2131!important;border-color:#ffe9f4!important;box-shadow:0 0 0 2px #efbeda25,0 4px 16px #10081440!important}

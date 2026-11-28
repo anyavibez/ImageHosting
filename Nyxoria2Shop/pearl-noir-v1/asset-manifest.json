@@ -1,0 +1,37 @@
+{
+  "brand": "Nyxoria2",
+  "theme": "Pearl Noir",
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "file": "assets/celestial-cursor-link.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/celestial-cursor-link.png",
+      "bytes": 292,
+      "sha256": "b0facdd8f976e571a2a4a3ba4e11fd154df27665f5d1ebfa6d7df9f88b9e0077"
+    },
+    {
+      "file": "assets/celestial-cursor.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/celestial-cursor.png",
+      "bytes": 366,
+      "sha256": "f3af1221480d3cd7547a63815f0a96c30ed32e10650b6eba599083ddc495b775"
+    },
+    {
+      "file": "assets/pearl-noir-hero.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/pearl-noir-hero.png",
+      "bytes": 2732577,
+      "sha256": "8bbcbf79f845d5aba27551e7ab45d3ed15c8cdda006646043455464878d39a32"
+    },
+    {
+      "file": "assets/ribbon-details.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/ribbon-details.png",
+      "bytes": 3321389,
+      "sha256": "9ec43ab0bcf9c1ad47a42c5d8e8da108aff9764e360c4add3a1b4d99daf439ba"
+    },
+    {
+      "file": "assets/rose-couture.png",
+      "url": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/rose-couture.png",
+      "bytes": 3373917,
+      "sha256": "6773a396708f5f389ff8a4145df246dfdadff1bc682588e13b514c1788e737d7"
+    }
+  ]
+}

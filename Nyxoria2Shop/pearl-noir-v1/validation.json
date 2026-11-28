@@ -1,0 +1,54 @@
+{
+  "brand": "Nyxoria2",
+  "theme": "Pearl Noir",
+  "sections": {
+    "home": {
+      "initial_tab": "home",
+      "sha256": "d7e2f269f5d1af53cf43ac831fb584269b499e101b6fb282cc287acac6e4a24d"
+    },
+    "shop": {
+      "initial_tab": "shop",
+      "sha256": "8586dde4b4e1e6afce3e778ce9656a8399aaa0e4b78760294d51cff8a0e25447"
+    },
+    "rooms": {
+      "initial_tab": "rooms",
+      "sha256": "6863dfd90de88029479f88da48af29cc52bf4d1fb731a4c63700552b61e2507c"
+    },
+    "clothing": {
+      "initial_tab": "clothing",
+      "sha256": "43cf2fd0f3af3053bf24998697a58da01fde4d5e171b4649b5f046068fc36f84"
+    },
+    "accessories": {
+      "initial_tab": "accessories",
+      "sha256": "f7fd4ef75b612567508fc5dac11324d7f2cff7d32f032e74e4a099e2d7da0b28"
+    },
+    "avatar-poses": {
+      "initial_tab": "avatar-poses",
+      "sha256": "2a478df717e051e3e0127668589ba40ec07efde1d9895920f1c830514e142eca"
+    },
+    "body": {
+      "initial_tab": "body",
+      "sha256": "140047397e1f21864d662448b2d1c57400a54647da123658af9e7f49ac1548f7"
+    },
+    "pets": {
+      "initial_tab": "pets",
+      "sha256": "3cc1bbec5d4939a1a405b573ecbfa9950cb640423d8e34314fed9767648da1bd"
+    },
+    "cutouts": {
+      "initial_tab": "cutouts",
+      "sha256": "77f35a5ba2aba1ad2566ac70c82450616b343377f412136efea7aadff0a27f49"
+    },
+    "creator-only": {
+      "initial_tab": "creator-only",
+      "sha256": "33828ef107275256c5707ddbeb5e158abc2a5ead49e61c095664791834e79f26"
+    }
+  },
+  "live_imvu_save_verified": false,
+  "asset_urls": [
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/pearl-noir-hero.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/rose-couture.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/ribbon-details.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/celestial-cursor.png",
+    "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/celestial-cursor-link.png"
+  ]
+}
