@@ -12,6 +12,11 @@ const homeEnd=markup.indexOf('class="anv-tab-panel anv-panel-shop"');
 let home=markup.slice(homeStart,homeEnd);
 home=home.replace('<div class="anv-collection-grid">','<p class="anv-panel-intro">Explore romantic couture, silver strands and beautiful finishing touches. Choose a collection and make the look your own.</p><div class="anv-collection-grid">');
 markup=markup.slice(0,homeStart)+home+markup.slice(homeEnd);
+// Keep internal category controls; remove external shop/catalogue actions.
+markup=markup.replace(/<div class="anv-link-box anv-cta">[\s\S]*?<\/div>/g,'');
+markup=markup.replace(/<a\b[^>]*href="https:\/\/www\.imvu\.com\/shop\/web_search\.php[^"]*"[^>]*>[\s\S]*?<\/a>/g,'');
+if(/https:\/\/www\.imvu\.com\/shop\/web_search\.php/.test(markup))throw Error('Catalogue link remains');
+
 let css=fs.readFileSync(path.join(root,'source/amethyst.css'),'utf8');
 for(const key of sections){css+='\n#anv-page-'+key+':checked ~ .anv-tab-panels > .anv-panel-'+key+'{display:block}\n#anv-page-'+key+':checked ~ .anv-tab-navigation > label[for="anv-page-'+key+'"]{background:linear-gradient(110deg,#c18af2,#efa8cb);border-color:#f7d2f0;color:#31183f;box-shadow:0 0 18px #bc81e52b;font-weight:bold}\n#anv-page-'+key+':focus-visible ~ .anv-tab-navigation > label[for="anv-page-'+key+'"]{outline:3px solid #ffe6f4;outline-offset:3px}\n';}
 function select(s,key){return s.replace(/\schecked="checked"/g,'').replace('id="anv-page-'+key+'"','id="anv-page-'+key+'" checked="checked"');}

@@ -6,4 +6,6 @@ Every category has the same shell width, hero height and content area height at 
 
 Rebuild: node build.cjs. Live IMVU save filtering remains unverified.
 
-Browser QA: all ten tabs tested at 1200, 820, 552 and 375 pixel viewport widths. Category areas have identical heights at each width. No horizontal overflow, overflowing section content or clipped cards was detected.
+RESTORED VERSION
+
+The latest Atelier enhancement was reverted to the prior Amethyst Rose layout. External shop and catalogue buttons have been removed. Internal category tabs and Creator Note remain.
