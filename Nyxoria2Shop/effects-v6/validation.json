@@ -1,0 +1,101 @@
+{
+  "theme": "Starlit Amethyst",
+  "galleryCards": 6,
+  "desktopGalleryColumns": 3,
+  "previewCursorTrail": true,
+  "imvuScriptFree": true,
+  "source": "User pasted theme",
+  "faqCount": 3,
+  "marketingPerksRemoved": true,
+  "homeImageFixed": true,
+  "creatorNoteCards": 6,
+  "navbarColumnsDesktop": 5,
+  "navbarRowsDesktop": 2,
+  "navbarAnimation": "none",
+  "externalShopButtons": 1,
+  "compatibilityFallback": true,
+  "sections": {
+    "home": {
+      "file": "nyxoria-home.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-home-v2.png",
+      "sha256": "28fbd2a5a41eb381515d89adef16036634649a017c34922c432165c5ac5c1260"
+    },
+    "shop": {
+      "file": "nyxoria-Furniture.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-shop-v2.png",
+      "sha256": "37069364a63eb9d439d5947f4872e9a78891a47ba56235371305ca10de25dca7"
+    },
+    "rooms": {
+      "file": "nyxoria-rooms.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-rooms-v2.png",
+      "sha256": "e67d4f2cbc5ee4e42737b8b70971c3bcae89dad7c2e771ccf4599cd28bc10928"
+    },
+    "clothing": {
+      "file": "nyxoria-clothing.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-clothing-v2.png",
+      "sha256": "5ae1a2905a7d65f28268b0494f49a683c205f78e4302323178df9b777ab778be"
+    },
+    "accessories": {
+      "file": "nyxoria-accessories.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-accessories-v2.png",
+      "sha256": "04b0e68064a5f8f8f80fee34dc215ae9884d01884d5007a84ea3f3ea7f7827e0"
+    },
+    "avatar-poses": {
+      "file": "nyxoria-avatar-poses.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-avatar-poses-v2.png",
+      "sha256": "ab1a4209cd90f902a13c526bb2856c33b27e1c488077f149d5128d6ea61e634b"
+    },
+    "body": {
+      "file": "nyxoria-body.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-body-v2.png",
+      "sha256": "f01011f2ace906127d30ffbe9a9e9798976510b03b8ca9e95b5975377880aeff"
+    },
+    "pets": {
+      "file": "nyxoria-pets.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-pets-v2.png",
+      "sha256": "f8d4172aae57969cd88c3d834badcd9b60f4259a796a980fa43d8eb6af2da2f2"
+    },
+    "cutouts": {
+      "file": "nyxoria-cutouts.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-cutouts-v2.png",
+      "sha256": "44257163eeacdc02810e695e500bc7c96397d756fbe1534f0efaf00170fb7450"
+    },
+    "creator-only": {
+      "file": "nyxoria-creator-only.html",
+      "hero": "https://raw.githubusercontent.com/anyavibez/ImageHosting/main/Nyxoria2Shop/pearl-noir-v1/assets/glam-creator-only-v2.png",
+      "sha256": "0e5ebe7c011666752b36d2dad18ab3997a5d788899f8a87db76a3d4a3c5e346a"
+    }
+  },
+  "browserVerified": true,
+  "browserChecks": {
+    "cases": 40,
+    "widths": [
+      1200,
+      820,
+      375,
+      320
+    ],
+    "galleryCards": 6,
+    "desktopRows": [
+      3,
+      3
+    ],
+    "mobileRows": [
+      2,
+      2,
+      2
+    ],
+    "allTenTabsSwitch": true,
+    "horizontalOverflow": 0,
+    "cardOverflow": 0,
+    "heroTextOverflow": 0,
+    "navbarAnimation": "none",
+    "customCursorUrlVerified": true,
+    "previewCursorParticleObserved": true,
+    "hoverParticleAnimationVerified": true,
+    "keyboardCollectionFocusVerified": true,
+    "ambientParticles": 18,
+    "inputStrippedSections": 10,
+    "inputStrippedAnswers": 3
+  }
+}
