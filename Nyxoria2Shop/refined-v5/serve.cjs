@@ -1,0 +1,3 @@
+const http=require('http'),fs=require('fs'),path=require('path');
+const root=__dirname;
+http.createServer((req,res)=>{const u=new URL(req.url,'http://127.0.0.1');let file=u.pathname==='/'?'index.html':u.pathname.slice(1);if(!/^(index\.html|remote-preview\.html|previews\/nyxoria-[a-zA-Z-]+\.html|assets\/[a-zA-Z0-9-]+\.png)$/.test(file)){res.writeHead(404);return res.end('Not found');}const full=path.join(root,file);if(!fs.existsSync(full)){res.writeHead(404);return res.end('Not found');}res.setHeader('Content-Type',file.endsWith('.png')?'image/png':'text/html; charset=utf-8');res.setHeader('Cache-Control','no-store');fs.createReadStream(full).pipe(res);}).listen(8792,'127.0.0.1',()=>console.log('Nyxoria preview: http://127.0.0.1:8792'));
