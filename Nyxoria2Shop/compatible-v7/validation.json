@@ -1,0 +1,100 @@
+{
+  "theme": "Compatible Starlit",
+  "criticalCssFirst": true,
+  "galleryTableRows": 2,
+  "galleryTableColumns": 3,
+  "particles": true,
+  "cursorTrail": false,
+  "sections": {
+    "home": {
+      "file": "nyxoria-home.html",
+      "characters": 53293,
+      "sha256": "5ee2b892ae1c73b1ca9e9bce1e276fb46e31ba215df7446b1b0e6001270c6564"
+    },
+    "shop": {
+      "file": "nyxoria-Furniture.html",
+      "characters": 53293,
+      "sha256": "22747d152f4ebd378cb2108b85b688a5495f2e9ac1af19f92b1d01995f52be70"
+    },
+    "rooms": {
+      "file": "nyxoria-rooms.html",
+      "characters": 53293,
+      "sha256": "eb836c40767d46664e85fa55a0e54fe33a6cfaea536124d004171cf5b3accecc"
+    },
+    "clothing": {
+      "file": "nyxoria-clothing.html",
+      "characters": 53293,
+      "sha256": "0c19a8fa0d3fe4e9195aca574480780cff4e9b2805285101955dcd28fc5bdd55"
+    },
+    "accessories": {
+      "file": "nyxoria-accessories.html",
+      "characters": 53293,
+      "sha256": "0dae9ae2de21ea8dde3bf4545c1a38a62849490dc1e9ba3d78af012a606cbc8f"
+    },
+    "avatar-poses": {
+      "file": "nyxoria-avatar-poses.html",
+      "characters": 53293,
+      "sha256": "8a62f973482d810dd80a3c432f931c211ddc815025f203a93c4fa1b599dee427"
+    },
+    "body": {
+      "file": "nyxoria-body.html",
+      "characters": 53293,
+      "sha256": "d2549647e59cf049eb4e796f77a24fafd319f6537e769bdf7fe5873b313a1f42"
+    },
+    "pets": {
+      "file": "nyxoria-pets.html",
+      "characters": 53293,
+      "sha256": "9151ee009a9673ee0fc4d19108378e885f0b29cd24208d049257f3f90e81be63"
+    },
+    "cutouts": {
+      "file": "nyxoria-cutouts.html",
+      "characters": 53293,
+      "sha256": "32f3c03963ab2ffba22915a455f9c8e6acabb43d2bcd9c1b666a01ec0cc37f86"
+    },
+    "creator-only": {
+      "file": "nyxoria-creator-only.html",
+      "characters": 53293,
+      "sha256": "72e8cf4a9684fadd1ab65f6f578d47bd97a7c1346b051991937fc2dd49ff89b1"
+    }
+  },
+  "browserVerified": true,
+  "reproducedBug": {
+    "method": "Previous snippet truncated to 65535 characters",
+    "visibleSections": 0,
+    "galleryRows": [
+      5,
+      1
+    ],
+    "visibleAnswers": 3
+  },
+  "browserChecks": {
+    "cases": 40,
+    "widths": [
+      1200,
+      820,
+      375,
+      320
+    ],
+    "allTenTabsSwitch": true,
+    "visibleSectionsNormal": 1,
+    "desktopGalleryRows": [
+      3,
+      3
+    ],
+    "mobileGalleryRows": [
+      2,
+      2,
+      2
+    ],
+    "horizontalOverflow": 0,
+    "cardOverflow": 0,
+    "heroTextOverflow": 0,
+    "homeImageLoads": true,
+    "pageParticleAnimation": "nyx-ambient",
+    "hoverParticleAnimation": "nyx-spark",
+    "cursorTrailParticles": 0,
+    "faqOpens": true,
+    "filteredSections": 10,
+    "filteredAnswers": 3
+  }
+}
