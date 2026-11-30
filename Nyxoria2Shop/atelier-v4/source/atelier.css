@@ -1,0 +1,116 @@
+/* Atelier edition: deeper editorial structure, richer Creator Note, shared sizing. */
+.anv-celestial{border-color:#9b72ac;border-radius:26px;background:#1b1028;box-shadow:0 35px 100px #09031266,0 0 0 6px #c597e20b}
+.anv-celestial .anv-announcement{display:flex;align-items:center;justify-content:center;gap:16px;min-height:36px;padding:7px 20px;background:linear-gradient(100deg,#543468,#704367,#543468);border-bottom:1px solid #a979ae55;color:#f4e2f6;text-align:center;font:14px/1.5 Arial,sans-serif;letter-spacing:.5px}
+.anv-celestial .anv-announcement span{color:#e9acd1}
+.anv-celestial .anv-header{background:radial-gradient(ellipse at top left,#4a2e5d,#281733 65%);padding-top:28px;padding-bottom:28px}
+.anv-celestial .anv-brand-mark{border-radius:50%;width:54px;height:54px;background:radial-gradient(circle,#9f6daf44,#e1a8d01a);box-shadow:0 0 0 5px #c598df0b,inset 0 0 18px #f1cef222}
+.anv-celestial .anv-header-shop{margin-left:auto;display:inline-block;padding:10px 17px;border:1px solid #a781ba;border-radius:30px;color:#efd6ef;font:14px/1.5 Arial,sans-serif;white-space:nowrap;transition:background .25s}
+.anv-celestial .anv-header-shop:hover{background:#a171ba33;border-color:#e8b8e4}
+.anv-celestial .anv-tab-hint{font-size:15px}
+.anv-celestial .anv-tab-hint i{padding:0 5px}
+.anv-celestial .anv-tab-navigation{padding-top:18px;padding-bottom:18px;background:linear-gradient(#21152d,#1c1227)}
+.anv-celestial .anv-tab-navigation label{background:linear-gradient(135deg,#3e2a4c,#2d1d3b);border-color:#765185;box-shadow:inset 0 1px 0 #d6b3e511}
+.anv-celestial .anv-hero:before{background:linear-gradient(90deg,#21102ffa 0%,#351a43ed 24%,#492951a3 43%,#2e173522 67%,transparent 85%)}
+.anv-celestial .anv-hero:after{inset:18px;border-color:#f4d3fa42;border-radius:16px;box-shadow:inset 0 0 30px #d9a7ea08}
+.anv-celestial .anv-hero-copy{width:46%;left:5.5%}
+.anv-celestial .anv-hero-eyebrow{display:block;margin-bottom:18px;color:#e2b9ef;font:14px/1.5 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.anv-celestial .anv-hero h1{font-size:58px;margin-bottom:20px;letter-spacing:-1.5px}
+.anv-celestial .anv-hero-sub{font-size:16px;line-height:1.8;max-width:30ch}
+.anv-celestial .anv-hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:26px}
+.anv-celestial .anv-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 17px;border:1px solid #f4c9ef;border-radius:9px;background:linear-gradient(120deg,#c397f3,#efb6d1);box-shadow:0 7px 18px #16092026;color:#34193f;font:600 14px/1.5 Arial,sans-serif;text-align:center;cursor:pointer;transition:transform .25s,filter .25s,box-shadow .25s}
+.anv-celestial .anv-action:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 9px 22px #a56cce33}
+.anv-celestial .anv-action-secondary{background:#3d254c99;border-color:#ba91cf;color:#f2d8ef;box-shadow:none}
+.anv-celestial .anv-hero-divider{margin-top:28px;width:170px}
+.anv-celestial .anv-hero-divider span{left:182px}
+.anv-celestial .anv-tab-panel>.anv-section{display:flex;flex-direction:column;height:900px;min-height:900px;background:radial-gradient(ellipse at top,#fdf8ff,#eee5f7);padding:44px 4%}
+.anv-celestial .anv-section-head h2{font-size:37px;color:#53316b}
+.anv-celestial .anv-section-kicker{display:block;margin-bottom:12px;color:#a275b9;font:14px/1.5 Arial,sans-serif;letter-spacing:1.9px;text-transform:uppercase}
+.anv-celestial .anv-panel-intro{max-width:840px;color:#6a517b;font-size:16px;line-height:1.8}
+.anv-celestial .anv-spotlight{height:222px;padding:21px;background:linear-gradient(135deg,#fffcff,#f0e6f9);border-color:#d0b8e1;border-radius:17px;box-shadow:0 8px 26px #5a30750c}
+.anv-celestial .anv-spotlight:before{left:22px;right:22px;height:2px;background:linear-gradient(90deg,#b580e5,#e5a4c9,transparent)}
+.anv-celestial .anv-piece-icon{display:flex;align-items:center;justify-content:center;width:30px;height:30px;margin-bottom:13px;border:1px solid #d4b8e2;border-radius:9px;color:#a16bb8;background:linear-gradient(#f9efff,#ecdef5);font:21px Georgia,serif}
+.anv-celestial .anv-spotlight h3{margin-bottom:10px;color:#57306c;font-size:23px}
+.anv-celestial .anv-spotlight p{font-size:16px;line-height:1.6;color:#755c84}
+.anv-celestial .anv-collection{height:460px;border-color:#b899cb;border-radius:19px}
+.anv-celestial .anv-collection:after{content:'';position:absolute;inset:9px;border:1px solid #f3ddfa44;border-radius:12px;pointer-events:none}
+.anv-celestial .anv-collection-label{padding:80px 24px 28px;background:linear-gradient(transparent,#26132ee8 45%,#21102b)}
+.anv-celestial .anv-collection-label h3{font-size:31px}
+.anv-celestial .anv-collection-label p{color:#e6c4ef;letter-spacing:.3px}
+.anv-celestial .anv-style-tip{display:flex;align-items:center;gap:18px;margin-top:auto;padding:19px 22px;border:1px solid #d4badf;border-radius:14px;background:linear-gradient(110deg,#f8eefb,#eadcf3);color:#69467d}
+.anv-celestial .anv-tip-star{font:29px Georgia,serif;color:#ae7bbb}
+.anv-celestial .anv-style-tip h3{margin-bottom:4px;font:21px/1.4 Georgia,serif;color:#623d77}
+.anv-celestial .anv-style-tip p{font:15px/1.7 Arial,sans-serif;color:#80628e}
+.anv-celestial .anv-creator-section>.anv-panel-intro{min-height:0;max-width:790px;margin-bottom:24px}
+.anv-celestial .anv-creator-layout{display:flex;gap:22px;flex:1;min-height:300px;margin-bottom:22px}
+.anv-celestial .anv-creator-letter{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;flex:0 0 43%;padding:26px 30px;border:1px solid #c8a3d5;border-radius:18px;background:radial-gradient(ellipse at top left,#f9edff,#e8d7f1);box-shadow:inset 0 0 0 5px #fff7}
+.anv-celestial .anv-creator-monogram{display:flex;align-items:center;justify-content:center;width:50px;height:50px;margin-bottom:17px;border:1px solid #b88cc8;border-radius:50%;background:#f8edfc;color:#9b66b0;font:italic 31px Georgia,serif;box-shadow:0 0 0 5px #bc95ce14}
+.anv-celestial .anv-small-label{display:block;color:#9b6ca9;font:13px/1.5 Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase}
+.anv-celestial .anv-creator-letter h3{margin:12px 0 14px;font:29px/1.25 Georgia,serif;color:#613d76}
+.anv-celestial .anv-creator-letter p{font:16px/1.85 Georgia,serif;color:#7d5b8e}
+.anv-celestial .anv-signature{display:block;margin-top:19px;color:#9d6eac;font:italic 27px Georgia,serif}
+.anv-celestial .anv-creator-guides{display:flex;flex-direction:column;flex:1;gap:12px;min-width:0}
+.anv-celestial .anv-guide-card{display:flex;align-items:center;gap:16px;flex:1;padding:20px;border:1px solid #d5bce2;border-radius:14px;background:#fcf7ff;box-shadow:0 4px 15px #67387e08}
+.anv-celestial .anv-guide-icon{flex:0 0 35px;color:#b181bf;text-align:center;font:30px Georgia,serif}
+.anv-celestial .anv-guide-card h3{margin-bottom:7px;color:#654278;font:22px/1.3 Georgia,serif}
+.anv-celestial .anv-guide-card p{font:16px/1.7 Arial,sans-serif;color:#7a6088}
+.anv-celestial .anv-personal-notice{flex-shrink:0;padding:22px 25px;border:1px solid #d5a8c9;border-left:4px solid #b679a9;border-radius:14px;background:linear-gradient(110deg,#faebf5,#f2e1f1);color:#835574}
+.anv-celestial .anv-notice-heading{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.anv-celestial .anv-notice-symbol{display:flex;align-items:center;justify-content:center;flex:0 0 33px;width:33px;height:33px;border:1px solid #c18bb6;border-radius:50%;color:#a26896;font:22px Georgia,serif}
+.anv-celestial .anv-notice-heading h3{font:23px/1.4 Georgia,serif;color:#865273}
+.anv-celestial .anv-notice-heading strong{margin-left:auto;flex-shrink:0;padding:6px 12px;border:1px solid #c79abf;border-radius:30px;background:#fff3fa;color:#9b6387;font:14px Arial,sans-serif}
+.anv-celestial .anv-personal-notice p{font:15px/1.8 Arial,sans-serif;color:#8d6680}
+.anv-celestial .anv-moodboard{padding:54px 4%;background:radial-gradient(ellipse at top,#472655,#2c193c 70%);border-color:#765080}
+.anv-celestial .anv-moodboard .anv-section-head h2{color:#f1c7e8}
+.anv-celestial .anv-gallery-copy{margin-bottom:32px;color:#d3b3de}
+.anv-celestial .anv-art-frame{position:relative;border-color:#936ca5;border-radius:17px;box-shadow:0 10px 30px #13091c33}
+.anv-celestial .anv-art-img{height:224px}
+.anv-celestial .anv-art-img img{transition:transform .6s}
+.anv-celestial .anv-art-frame:hover img{transform:scale(1.04)}
+.anv-celestial .anv-art-cap{padding-top:18px;padding-bottom:18px;background:linear-gradient(#34203f,#281730);color:#f3d4ed;font-size:19px}
+.anv-celestial .anv-art-cap small{color:#ba98d0}
+.anv-celestial .anv-journey{display:flex;align-items:stretch;min-height:560px;border-bottom:1px solid #795187;background:#22132e}
+.anv-celestial .anv-journey-copy{flex:0 0 54%;padding:55px 5%;background:radial-gradient(ellipse at top left,#4a2b5b77,transparent)}
+.anv-celestial .anv-journey h2{margin:15px 0 22px;color:#f7e7fb;font:43px/1.2 Georgia,serif;letter-spacing:-.5px}
+.anv-celestial .anv-journey h2 em{color:#efb2d4;font-weight:normal}
+.anv-celestial .anv-journey-copy>p{margin-bottom:24px;color:#cdb1db;font:16px/1.9 Arial,sans-serif;max-width:40ch}
+.anv-celestial .anv-journey-links{display:flex;flex-direction:column;gap:0;margin:0 0 25px}
+.anv-celestial .anv-journey-links label{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:45px;padding:10px 0;border-bottom:1px solid #684176;color:#e9c9e8;font:15px/1.5 Arial,sans-serif;cursor:pointer;transition:color .2s,padding .2s}
+.anv-celestial .anv-journey-links label:hover{color:#fff0fb;padding-left:6px}
+.anv-celestial .anv-journey-links label span{color:#bc92d0;font:18px Georgia,serif}
+.anv-celestial .anv-journey-art{position:relative;flex:1;min-width:0;overflow:hidden;background:#56334f}
+.anv-celestial .anv-journey-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:77% center}
+.anv-celestial .anv-journey-art:after{content:'';position:absolute;inset:14px;border:1px solid #f5d3ed66;border-radius:12px;pointer-events:none}
+.anv-celestial .anv-journey-caption{position:absolute;left:24px;right:24px;bottom:28px;padding:14px 10px;border:1px solid #ddb8d15c;background:#341c37cf;border-radius:8px;color:#f2d6ed;text-align:center;font:16px Georgia,serif}
+.anv-celestial .anv-journey-caption i{padding:0 9px;color:#dca2c8;font-style:normal}
+.anv-celestial .anv-faq{display:flex;gap:40px;padding:55px 5%;border-bottom:1px solid #735080;background:radial-gradient(ellipse at top right,#3b244c,#291a38)}
+.anv-celestial .anv-faq>.anv-section-head{flex:0 0 34%;text-align:left;margin:0}
+.anv-celestial .anv-faq h2{font:32px/1.3 Georgia,serif;color:#edc5e8}
+.anv-celestial .anv-faq .anv-section-head p{margin-top:18px;color:#c7a8d8;font:16px/1.8 Arial,sans-serif}
+.anv-celestial .anv-faq-list{flex:1;min-width:0}
+.anv-celestial .anv-faq-item{position:relative;margin-bottom:12px;border:1px solid #80588f;border-radius:12px;background:#35213f;overflow:hidden}
+.anv-celestial .anv-faq-item:last-child{margin-bottom:0}
+.anv-celestial .anv-faq-toggle{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%)}
+.anv-celestial .anv-faq-question{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:63px;padding:18px 22px;color:#efdaee;font:18px/1.5 Georgia,serif;cursor:pointer}
+.anv-celestial .anv-faq-question>span{color:#bc88d0;font:26px Arial,sans-serif;transition:transform .2s}
+.anv-celestial .anv-faq-answer{display:none;padding:0 22px 20px;color:#c9a9d8}
+.anv-celestial .anv-faq-answer p{font:16px/1.8 Arial,sans-serif}
+.anv-celestial .anv-faq-toggle:checked~.anv-faq-answer{display:block}
+.anv-celestial .anv-faq-toggle:checked+.anv-faq-question>span{transform:rotate(45deg)}
+.anv-celestial .anv-faq-toggle:focus-visible+label{outline:3px solid #efbbdf;outline-offset:-4px}
+.anv-celestial .anv-rights-wrap{position:relative;background:#1d1228;border-bottom:1px solid #6b4479}
+.anv-celestial .anv-rights-toggle{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:65px;padding:18px 5%;color:#bda0cc;font:16px/1.6 Arial,sans-serif;cursor:pointer}
+.anv-celestial .anv-rights-toggle span{font-size:24px;color:#bd91ce;transition:transform .2s}
+.anv-celestial .anv-rights-content{display:none}
+.anv-celestial #anv-rights-toggle:checked~.anv-rights-content{display:block}
+.anv-celestial #anv-rights-toggle:checked+.anv-rights-toggle span{transform:rotate(45deg)}
+.anv-celestial .anv-footer{padding:42px 5%;background:radial-gradient(ellipse at top,#35203f,#1b1025);border-top:0}
+.anv-celestial .anv-footer-ornament{display:block;margin-bottom:18px;color:#d4a2d6;font:26px Georgia,serif}
+.anv-celestial .anv-footer .anv-brand-name{font-size:37px;color:#f5e0f5}
+.anv-celestial .anv-footer p{color:#c8a8d5}
+.anv-celestial .anv-footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:25px;margin:23px 0}
+.anv-celestial .anv-footer-links label,.anv-celestial .anv-footer-links a{display:flex;align-items:center;min-height:40px;color:#dec0e4;font:15px/1.5 Arial,sans-serif;cursor:pointer;transition:color .2s}
+.anv-celestial .anv-footer-links label:hover,.anv-celestial .anv-footer-links a:hover{color:#ffdbf2}
+.anv-celestial .anv-footer>small{color:#a382b5;font:13px/1.7 Arial,sans-serif}
+@media(min-width:701px) and (max-width:950px){.anv-celestial .anv-tab-hint{display:none}.anv-celestial .anv-hero h1{font-size:48px}.anv-celestial .anv-hero-copy{width:49%}.anv-celestial .anv-tab-panel>.anv-section{height:1060px;min-height:1060px}.anv-celestial .anv-spotlight{height:280px;padding:20px}.anv-celestial .anv-collection{height:570px}.anv-celestial .anv-creator-letter{padding:22px}.anv-celestial .anv-creator-letter h3{font-size:26px}.anv-celestial .anv-guide-card{padding:18px 15px;gap:10px}.anv-celestial .anv-guide-icon{flex-basis:26px;font-size:25px}.anv-celestial .anv-notice-heading{flex-wrap:wrap}.anv-celestial .anv-notice-heading strong{margin-left:47px}.anv-celestial .anv-journey-copy{flex-basis:57%;padding:45px 4%}.anv-celestial .anv-journey h2{font-size:36px}.anv-celestial .anv-journey-caption{font-size:14px;left:15px;right:15px}.anv-celestial .anv-faq{gap:25px}.anv-celestial .anv-faq h2{font-size:28px}}
+@media(max-width:700px){.anv-celestial{border-radius:0}.anv-celestial .anv-announcement{font-size:12px;letter-spacing:0;gap:9px;padding:8px 12px}.anv-celestial .anv-header{gap:10px;padding:23px 5%}.anv-celestial .anv-brand{gap:10px}.anv-celestial .anv-brand-mark{width:40px;height:40px;font-size:24px}.anv-celestial .anv-brand-name{font-size:28px}.anv-celestial .anv-brand small{font-size:12px;letter-spacing:1px}.anv-celestial .anv-header-shop{padding:9px 12px;font-size:14px}.anv-celestial .anv-hero:before{background:linear-gradient(0deg,#23102ffc,#34133bf2 30%,#3e1b4855 63%,transparent 90%)}.anv-celestial .anv-hero:after{inset:10px}.anv-celestial .anv-hero-copy{left:7%;bottom:27px;width:86%}.anv-celestial .anv-hero-eyebrow{font-size:12px;letter-spacing:1.5px;margin-bottom:13px}.anv-celestial .anv-hero h1{font-size:41px;line-height:1.12;letter-spacing:-.8px;margin-bottom:12px}.anv-celestial .anv-hero-sub{font-size:16px;line-height:1.7;max-width:32ch}.anv-celestial .anv-hero-actions{margin-top:20px;gap:8px}.anv-celestial .anv-action{font-size:14px;padding:10px 12px;min-height:43px}.anv-celestial .anv-tab-panel>.anv-section{height:1380px;min-height:1380px;padding:34px 5%}.anv-celestial .anv-section-head h2{font-size:30px}.anv-celestial .anv-section-kicker{font-size:12px;letter-spacing:1.4px}.anv-celestial .anv-spotlight{height:273px;padding:18px 14px}.anv-celestial .anv-piece-icon{width:27px;height:27px;margin-bottom:14px;font-size:20px}.anv-celestial .anv-spotlight h3{font-size:23px}.anv-celestial .anv-spotlight p{font-size:16px;line-height:1.65}.anv-celestial .anv-collection{height:405px}.anv-celestial .anv-collection-label{padding:60px 14px 22px}.anv-celestial .anv-collection-label h3{font-size:26px}.anv-celestial .anv-style-tip{gap:12px;padding:18px 16px}.anv-celestial .anv-tip-star{font-size:25px}.anv-celestial .anv-style-tip h3{font-size:21px}.anv-celestial .anv-style-tip p{font-size:15px;line-height:1.7}.anv-celestial .anv-creator-section>.anv-panel-intro{margin-bottom:22px;font-size:16px}.anv-celestial .anv-creator-layout{flex-direction:column;gap:16px;min-height:0;margin-bottom:20px}.anv-celestial .anv-creator-letter{flex:0 0 auto;padding:24px;display:block}.anv-celestial .anv-creator-monogram{float:right;margin:3px 0 10px 12px;width:45px;height:45px}.anv-celestial .anv-creator-letter h3{font-size:28px}.anv-celestial .anv-creator-letter p{font-size:16px;line-height:1.8}.anv-celestial .anv-signature{font-size:25px;margin-top:15px}.anv-celestial .anv-creator-guides{flex:1;gap:10px}.anv-celestial .anv-guide-card{padding:17px 15px;gap:12px}.anv-celestial .anv-guide-icon{flex-basis:29px;font-size:26px}.anv-celestial .anv-guide-card h3{font-size:23px}.anv-celestial .anv-guide-card p{font-size:16px;line-height:1.65}.anv-celestial .anv-personal-notice{padding:20px 18px}.anv-celestial .anv-notice-heading{gap:10px;flex-wrap:wrap;margin-bottom:13px}.anv-celestial .anv-notice-heading>div{flex:1}.anv-celestial .anv-notice-heading h3{font-size:22px}.anv-celestial .anv-notice-heading strong{margin-left:43px;padding:6px 13px}.anv-celestial .anv-personal-notice p{font-size:15px;line-height:1.8}.anv-celestial .anv-moodboard{padding-top:44px;padding-bottom:44px}.anv-celestial .anv-art-img{height:230px}.anv-celestial .anv-journey{flex-direction:column}.anv-celestial .anv-journey-copy{padding:42px 6%;flex-basis:auto}.anv-celestial .anv-journey h2{font-size:38px}.anv-celestial .anv-journey-art{flex:none;height:420px;min-height:420px}.anv-celestial .anv-journey-art img{object-position:72% 30%}.anv-celestial .anv-journey-links label{font-size:15px}.anv-celestial .anv-journey .anv-action{font-size:15px;padding:12px 19px}.anv-celestial .anv-faq{flex-direction:column;gap:25px;padding:42px 6%}.anv-celestial .anv-faq h2{font-size:31px}.anv-celestial .anv-faq .anv-section-head p{margin-top:12px}.anv-celestial .anv-faq-question{font-size:19px;padding:18px}.anv-celestial .anv-faq-answer{padding:0 18px 20px}.anv-celestial .anv-rights-toggle{font-size:15px;padding:18px 6%}.anv-celestial .anv-footer{padding:37px 6%}.anv-celestial .anv-footer-links{gap:22px}.anv-celestial .anv-footer>small{font-size:13px}}
+@media(max-width:340px){.anv-celestial .anv-header-shop{font-size:14px;padding:8px}.anv-celestial .anv-brand-name{font-size:26px}.anv-celestial .anv-brand-mark{width:32px;height:32px}.anv-celestial .anv-tab-panel>.anv-section{height:1600px;min-height:1600px}.anv-celestial .anv-spotlight{height:300px}.anv-celestial .anv-hero h1{font-size:36px}.anv-celestial .anv-action{font-size:14px}.anv-celestial .anv-announcement{font-size:12px}.anv-celestial .anv-journey h2{font-size:34px}}
